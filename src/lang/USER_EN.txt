@@ -8077,3 +8077,7 @@ UIMTT_ContinueWatching=Continue watching
 UIMTT_ReturnLobby=Return to lobby
 UIMTT_ObservedRoomDissolved=The table you were watching has been closed.
 UIClassicTableSitDown=Sit down
+UIOfficialB_News=Platform news
+UIOfficialB_Popular=Popular
+UIOfficialB_PlayWithFriends=Play with friends
+UIOfficialB_InviteCodeHint=Enter the 7-digit invitation code
