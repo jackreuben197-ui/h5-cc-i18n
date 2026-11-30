@@ -8078,6 +8078,7 @@ UIMTT_ReturnLobby=返回大廳
 UIMTT_ObservedRoomDissolved=目前觀戰房間已解散
 UIClassicTableSitDown=入座
 UIOfficialB_News=平台資訊
+UIOfficialB_NewsDetail=資訊詳情
 UIOfficialB_Popular=熱門
 UIOfficialB_PlayWithFriends=與好友一起玩
 UIOfficialB_InviteCodeHint=請輸入 7 位數字邀請碼

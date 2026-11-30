@@ -8078,6 +8078,7 @@ UIMTT_ReturnLobby=Voltar ao lobby
 UIMTT_ObservedRoomDissolved=A mesa que você estava assistindo foi encerrada.
 UIClassicTableSitDown=Sentar
 UIOfficialB_News=Notícias da plataforma
+UIOfficialB_NewsDetail=Detalhes da notícia
 UIOfficialB_Popular=Em destaque
 UIOfficialB_PlayWithFriends=Jogue com amigos
 UIOfficialB_InviteCodeHint=Digite o código de convite de 7 dígitos
