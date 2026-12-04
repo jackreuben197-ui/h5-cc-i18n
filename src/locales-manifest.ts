@@ -10,7 +10,7 @@ export var localeFiles: Record<string, string> = {
   'ja': 'i18n/h5-cc-i18n.ja.c4fcf5e8.js',
   'ko': 'i18n/h5-cc-i18n.ko.cdbd1513.js',
   'pt': 'i18n/h5-cc-i18n.pt.28ad0278.js',
-  'ru': 'i18n/h5-cc-i18n.ru.6ad66f26.js',
+  'ru': 'i18n/h5-cc-i18n.ru.8a95831c.js',
   'th': 'i18n/h5-cc-i18n.th.d2e2a1b8.js',
   'zh-TW': 'i18n/h5-cc-i18n.zh-TW.139c0f0d.js',
   'vi': 'i18n/h5-cc-i18n.vi.f4dcad34.js',
