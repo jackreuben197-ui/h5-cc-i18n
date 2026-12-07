@@ -8117,3 +8117,6 @@ UITribeReport_NoAbnormality=No abnormality
 UITribeReport_Compensated=Compensated
 UITribeReport_Target=Reported player
 UITribeReport_MissingIdentity=Player identity is not ready. Please try again later.
+UITribeReport_OpponentsHint=Only opponents you have played against at this table are shown. Select multiple players.
+UITribeReport_NoOpponents=No players to report
+UITribeReport_NoOpponentsHint=You have not played against anyone at this table yet.

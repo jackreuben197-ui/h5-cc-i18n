@@ -8117,3 +8117,6 @@ UITribeReport_NoAbnormality=Sem anomalias
 UITribeReport_Compensated=Compensado
 UITribeReport_Target=Jogador denunciado
 UITribeReport_MissingIdentity=A identidade do jogador ainda não está disponível. Tente novamente.
+UITribeReport_OpponentsHint=Apenas adversários com quem jogou nesta mesa. Pode selecionar vários.
+UITribeReport_NoOpponents=Nenhum jogador para denunciar
+UITribeReport_NoOpponentsHint=Ainda não jogou contra ninguém nesta mesa.

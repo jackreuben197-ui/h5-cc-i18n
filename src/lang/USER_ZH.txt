@@ -8116,3 +8116,6 @@ UITribeReport_NoAbnormality=无异常
 UITribeReport_Compensated=已补偿
 UITribeReport_Target=被举报人
 UITribeReport_MissingIdentity=玩家身份信息尚未就绪，请稍后重试
+UITribeReport_OpponentsHint=仅显示本桌与你对弈过的玩家，可多选。
+UITribeReport_NoOpponents=暂无可举报的玩家
+UITribeReport_NoOpponentsHint=你还没有与本桌玩家对弈。
