@@ -7179,6 +7179,7 @@ PageMessageApplyForUC=Application de UC
 PageMineClubCareer=Carrière en club
 PageMineFriendTableCareer=Carrière de jetons
 PageMineMessageBoard=Tableau de messages
+UICommon_Coin=Pièces
 Wallet_Title=Portefeuille
 Wallet_Deposit=Dépôt
 Wallet_Withdraw=Recycler

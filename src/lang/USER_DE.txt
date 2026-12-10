@@ -7179,6 +7179,7 @@ PageMessageApplyForUC=UC-Anwendung
 PageMineClubCareer=Vereinskarriere
 PageMineFriendTableCareer=Chips-Karriere
 PageMineMessageBoard=Messageboard
+UICommon_Coin=Münzen
 Wallet_Title=Wallet
 Wallet_Deposit=Einzahlen
 Wallet_Withdraw=Recyceln

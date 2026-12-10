@@ -7179,6 +7179,7 @@ PageMessageApplyForUC=Applicazione UC
 PageMineClubCareer=Carriera nel club
 PageMineFriendTableCareer=Carriera fiches
 PageMineMessageBoard=Bacheca
+UICommon_Coin=Monete
 Wallet_Title=Wallet
 Wallet_Deposit=Deposito
 Wallet_Withdraw=Riciclare

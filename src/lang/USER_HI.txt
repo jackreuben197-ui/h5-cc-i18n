@@ -7179,6 +7179,7 @@ PageMessageApplyForUC=यूसी एप्लीकेशन
 PageMineClubCareer=क्लब कैरियर
 PageMineFriendTableCareer=चिप्स कैरियर
 PageMineMessageBoard=संदेश बोर्ड
+UICommon_Coin=सिक्के
 Wallet_Title=वॉलेट
 Wallet_Deposit=जमा
 Wallet_Withdraw=पुनर्प्राप्ति

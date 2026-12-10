@@ -7179,6 +7179,7 @@ PageMessageApplyForUC=แอปพลิเคชัน UC
 PageMineClubCareer=อาชีพสโมสร
 PageMineFriendTableCareer=อาชีพชิป
 PageMineMessageBoard=กระดานข้อความ
+UICommon_Coin=เหรียญ
 Wallet_Title=วอลเล็ต
 Wallet_Deposit=ฝาก
 Wallet_Withdraw=รีไซเคิล

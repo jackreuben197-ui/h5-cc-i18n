@@ -7179,6 +7179,7 @@ PageMessageApplyForUC=UC 지원
 PageMineClubCareer=클럽 경력
 PageMineFriendTableCareer=칩 커리어
 PageMineMessageBoard=메시지 보드
+UICommon_Coin=코인
 Wallet_Title=지갑
 Wallet_Deposit=충전
 Wallet_Withdraw=재활용

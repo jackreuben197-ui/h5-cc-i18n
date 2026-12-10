@@ -7179,6 +7179,7 @@ PageMessageApplyForUC=Ứng dụng UC
 PageMineClubCareer=Sự nghiệp câu lạc bộ
 PageMineFriendTableCareer=Sự nghiệp chip
 PageMineMessageBoard=Bảng tin
+UICommon_Coin=Xu
 Wallet_Title=Ví
 Wallet_Deposit=Nạp
 Wallet_Withdraw=Tái chế

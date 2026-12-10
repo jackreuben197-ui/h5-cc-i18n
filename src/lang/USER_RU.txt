@@ -7179,6 +7179,7 @@ PageMessageApplyForUC=Заявка на UC
 PageMineClubCareer=Клубная карьера
 PageMineFriendTableCareer=Карьера фишек
 PageMineMessageBoard=Доска объявлений
+UICommon_Coin=Монеты
 Wallet_Title=Кошелёк
 Wallet_Deposit=Депозит
 Wallet_Withdraw=Переработка

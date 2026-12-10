@@ -7188,6 +7188,7 @@ PageMessageApplyForUC=Pedido de UC
 PageMineClubCareer=Carreira no Clube
 PageMineFriendTableCareer=Carreira de Fichas
 PageMineMessageBoard=Mural de mensagens
+UICommon_Coin=Moedas
 Wallet_Title=Carteira
 Wallet_Deposit=Depósito
 Wallet_Withdraw=Saque

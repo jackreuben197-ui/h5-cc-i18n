@@ -7188,6 +7188,7 @@ PageMessageApplyForUC=Union Coin Application
 PageMineClubCareer=Club Career
 PageMineFriendTableCareer=Stack Career
 PageMineMessageBoard=Message Board
+UICommon_Coin=Coins
 Wallet_Title=Wallet
 Wallet_Deposit=Deposit
 Wallet_Withdraw=Withdraw
