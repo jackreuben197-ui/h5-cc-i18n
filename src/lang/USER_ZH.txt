@@ -7189,6 +7189,7 @@ PageMessageApplyForUC=联盟币申请
 PageMineClubCareer=俱乐部生涯
 PageMineFriendTableCareer=朋友桌生涯
 PageMineMessageBoard=留言板
+UICommon_Coin=币
 Wallet_Title=钱包
 Wallet_Deposit=充值
 Wallet_Withdraw=回收
