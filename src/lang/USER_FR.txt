@@ -8402,3 +8402,5 @@ UITribeReport_MissingIdentity=L’identité du joueur n’est pas encore prête.
 UITribeReport_OpponentsHint=Seuls les adversaires affrontés à cette table sont affichés. Sélection multiple possible.
 UITribeReport_NoOpponents=Aucun joueur à signaler
 UITribeReport_NoOpponentsHint=Vous n’avez encore joué contre personne à cette table.
+UIMineFeedback_AttachLogs=Joindre les journaux de diagnostic
+UIMineFeedback_LogDetails=Les données de l’appareil, les phases de jeu, l’état du réseau et les erreurs des dernières 48 h aident à analyser les écrans blancs et autres problèmes.

@@ -8407,3 +8407,5 @@ UITribeReport_MissingIdentity=A identidade do jogador ainda não está disponív
 UITribeReport_OpponentsHint=Apenas adversários com quem jogou nesta mesa. Pode selecionar vários.
 UITribeReport_NoOpponents=Nenhum jogador para denunciar
 UITribeReport_NoOpponentsHint=Ainda não jogou contra ninguém nesta mesa.
+UIMineFeedback_AttachLogs=Anexar registros de diagnóstico
+UIMineFeedback_LogDetails=Inclui dados do dispositivo, fases do jogo, estado da rede e erros das últimas 48 horas para investigar problemas como a tela em branco.

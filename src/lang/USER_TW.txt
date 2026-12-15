@@ -8406,3 +8406,5 @@ UITribeReport_MissingIdentity=玩家身分資訊尚未就緒，請稍後重試
 UITribeReport_OpponentsHint=僅顯示本桌與你對弈過的玩家，可多選。
 UITribeReport_NoOpponents=暫無可舉報的玩家
 UITribeReport_NoOpponentsHint=你還沒有與本桌玩家對弈。
+UIMineFeedback_AttachLogs=附上診斷日誌
+UIMineFeedback_LogDetails=包含近 48 小時的裝置環境、牌局階段、網路狀態及錯誤記錄，用於排查白屏等問題。

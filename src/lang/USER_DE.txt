@@ -8402,3 +8402,5 @@ UITribeReport_MissingIdentity=Spieleridentität ist noch nicht bereit. Bitte sp�
 UITribeReport_OpponentsHint=Es werden nur Gegner angezeigt, gegen die Sie an diesem Tisch gespielt haben. Mehrfachauswahl möglich.
 UITribeReport_NoOpponents=Keine Spieler zu melden
 UITribeReport_NoOpponentsHint=Sie haben an diesem Tisch noch gegen niemanden gespielt.
+UIMineFeedback_AttachLogs=Diagnoseprotokolle anhängen
+UIMineFeedback_LogDetails=Gerätedaten, Spielphasen, Netzwerkstatus und Fehler der letzten 48 Stunden helfen bei der Analyse von Problemen wie einem leeren Bildschirm.

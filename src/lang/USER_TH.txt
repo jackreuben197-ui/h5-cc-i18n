@@ -8402,3 +8402,5 @@ UITribeReport_MissingIdentity=ข้อมูลผู้เล่นยัง�
 UITribeReport_OpponentsHint=แสดงเฉพาะคู่แข่งที่คุณเคยเล่นด้วยที่โต๊ะนี้ สามารถเลือกได้หลายคน
 UITribeReport_NoOpponents=ไม่มีผู้เล่นให้รายงาน
 UITribeReport_NoOpponentsHint=คุณยังไม่ได้เล่นกับใครที่โต๊ะนี้
+UIMineFeedback_AttachLogs=แนบบันทึกการวินิจฉัย
+UIMineFeedback_LogDetails=รวมข้อมูลอุปกรณ์ ขั้นตอนการเล่น สถานะเครือข่าย และข้อผิดพลาดใน 48 ชั่วโมงที่ผ่านมา เพื่อวิเคราะห์ปัญหา เช่น หน้าจอขาว

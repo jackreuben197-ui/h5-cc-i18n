@@ -8402,3 +8402,5 @@ UITribeReport_MissingIdentity=खिलाड़ी की पहचान अ�
 UITribeReport_OpponentsHint=केवल वे विरोधी दिखाए जाते हैं जिनके साथ आपने इस टेबल पर खेला है। एक से अधिक चुनें।
 UITribeReport_NoOpponents=रिपोर्ट करने के लिए कोई खिलाड़ी नहीं
 UITribeReport_NoOpponentsHint=आपने अभी तक इस टेबल पर किसी के साथ नहीं खेला है।
+UIMineFeedback_AttachLogs=डायग्नोस्टिक लॉग संलग्न करें
+UIMineFeedback_LogDetails=खाली स्क्रीन जैसी समस्याओं की जाँच के लिए पिछले 48 घंटों की डिवाइस जानकारी, खेल के चरण, नेटवर्क की स्थिति और त्रुटियाँ शामिल हैं।

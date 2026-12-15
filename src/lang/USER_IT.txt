@@ -8402,3 +8402,5 @@ UITribeReport_MissingIdentity=L’identità del giocatore non è ancora pronta. 
 UITribeReport_OpponentsHint=Vengono mostrati solo gli avversari con cui hai giocato a questo tavolo. Puoi selezionarne più di uno.
 UITribeReport_NoOpponents=Nessun giocatore da segnalare
 UITribeReport_NoOpponentsHint=Non hai ancora giocato contro nessuno a questo tavolo.
+UIMineFeedback_AttachLogs=Allega i log di diagnostica
+UIMineFeedback_LogDetails=Includono dati del dispositivo, fasi di gioco, stato della rete ed errori delle ultime 48 ore per analizzare problemi come lo schermo bianco.

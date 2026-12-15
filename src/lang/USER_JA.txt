@@ -8402,3 +8402,5 @@ UITribeReport_MissingIdentity=プレイヤー情報がまだ準備できてい�
 UITribeReport_OpponentsHint=このテーブルで対戦した相手のみ表示されます。複数選択できます。
 UITribeReport_NoOpponents=通報できるプレイヤーがいません
 UITribeReport_NoOpponentsHint=このテーブルではまだ誰とも対戦していません。
+UIMineFeedback_AttachLogs=診断ログを添付
+UIMineFeedback_LogDetails=画面が白くなるなどの問題を調査するため、過去48時間の端末情報、ゲームの進行段階、通信状態、エラー記録を含みます。

@@ -8402,3 +8402,5 @@ UITribeReport_MissingIdentity=Thông tin người chơi chưa sẵn sàng. Vui l
 UITribeReport_OpponentsHint=Chỉ hiển thị những đối thủ bạn đã chơi cùng tại bàn này. Có thể chọn nhiều người.
 UITribeReport_NoOpponents=Không có người chơi để báo cáo
 UITribeReport_NoOpponentsHint=Bạn chưa chơi với ai tại bàn này.
+UIMineFeedback_AttachLogs=Đính kèm nhật ký chẩn đoán
+UIMineFeedback_LogDetails=Bao gồm thông tin thiết bị, giai đoạn ván bài, trạng thái mạng và lỗi trong 48 giờ qua để kiểm tra các sự cố như màn hình trắng.
