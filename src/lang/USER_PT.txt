@@ -8121,3 +8121,5 @@ UITribeReport_MissingIdentity=A identidade do jogador ainda não está disponív
 UITribeReport_OpponentsHint=Apenas adversários com quem jogou nesta mesa. Pode selecionar vários.
 UITribeReport_NoOpponents=Nenhum jogador para denunciar
 UITribeReport_NoOpponentsHint=Ainda não jogou contra ninguém nesta mesa.
+UIGameplaySetting_OneKeyMute=Silenciar todos
+UIGameplaySetting_OneKeyPowerSaving=Economia de energia

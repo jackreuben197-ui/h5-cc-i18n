@@ -8121,3 +8121,5 @@ UITribeReport_MissingIdentity=Player identity is not ready. Please try again lat
 UITribeReport_OpponentsHint=Only opponents you have played against at this table are shown. Select multiple players.
 UITribeReport_NoOpponents=No players to report
 UITribeReport_NoOpponentsHint=You have not played against anyone at this table yet.
+UIGameplaySetting_OneKeyMute=Mute All
+UIGameplaySetting_OneKeyPowerSaving=Power Saving
