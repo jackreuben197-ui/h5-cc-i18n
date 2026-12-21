@@ -8408,3 +8408,5 @@ UITribeReport_NoOpponents=暂无可举报的玩家
 UITribeReport_NoOpponentsHint=你还没有与本桌玩家对弈。
 UIMineFeedback_AttachLogs=附上诊断日志
 UIMineFeedback_LogDetails=包含近 48 小时的设备环境、牌局阶段、网络状态和错误记录，用于排查白屏等问题。
+UIGameplaySetting_OneKeyMute=一键静音
+UIGameplaySetting_OneKeyPowerSaving=一键省电

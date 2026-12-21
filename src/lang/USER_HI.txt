@@ -8404,3 +8404,5 @@ UITribeReport_NoOpponents=रिपोर्ट करने के लिए �
 UITribeReport_NoOpponentsHint=आपने अभी तक इस टेबल पर किसी के साथ नहीं खेला है।
 UIMineFeedback_AttachLogs=डायग्नोस्टिक लॉग संलग्न करें
 UIMineFeedback_LogDetails=खाली स्क्रीन जैसी समस्याओं की जाँच के लिए पिछले 48 घंटों की डिवाइस जानकारी, खेल के चरण, नेटवर्क की स्थिति और त्रुटियाँ शामिल हैं।
+UIGameplaySetting_OneKeyMute=सभी म्यूट
+UIGameplaySetting_OneKeyPowerSaving=पावर सेविंग

@@ -8404,3 +8404,5 @@ UITribeReport_NoOpponents=Нет игроков для жалобы
 UITribeReport_NoOpponentsHint=Вы ещё ни с кем не играли за этим столом.
 UIMineFeedback_AttachLogs=Прикрепить журналы диагностики
 UIMineFeedback_LogDetails=Для анализа белого экрана и других сбоев передаются сведения об устройстве, этапах игры, состоянии сети и ошибках за последние 48 часов.
+UIGameplaySetting_OneKeyMute=Без звука
+UIGameplaySetting_OneKeyPowerSaving=Экономия заряда

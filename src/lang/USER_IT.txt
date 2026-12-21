@@ -8404,3 +8404,5 @@ UITribeReport_NoOpponents=Nessun giocatore da segnalare
 UITribeReport_NoOpponentsHint=Non hai ancora giocato contro nessuno a questo tavolo.
 UIMineFeedback_AttachLogs=Allega i log di diagnostica
 UIMineFeedback_LogDetails=Includono dati del dispositivo, fasi di gioco, stato della rete ed errori delle ultime 48 ore per analizzare problemi come lo schermo bianco.
+UIGameplaySetting_OneKeyMute=Silenzia tutti
+UIGameplaySetting_OneKeyPowerSaving=Risparmio energetico

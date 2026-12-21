@@ -8584,7 +8584,9 @@ var deMap = {
     "UITribeReport_NoOpponents": "Keine Spieler zu melden",
     "UITribeReport_NoOpponentsHint": "Sie haben an diesem Tisch noch gegen niemanden gespielt.",
     "UIMineFeedback_AttachLogs": "Diagnoseprotokolle anh\xE4ngen",
-    "UIMineFeedback_LogDetails": "Ger\xE4tedaten, Spielphasen, Netzwerkstatus und Fehler der letzten 48 Stunden helfen bei der Analyse von Problemen wie einem leeren Bildschirm."
+    "UIMineFeedback_LogDetails": "Ger\xE4tedaten, Spielphasen, Netzwerkstatus und Fehler der letzten 48 Stunden helfen bei der Analyse von Problemen wie einem leeren Bildschirm.",
+    "UIGameplaySetting_OneKeyMute": "Alle stumm",
+    "UIGameplaySetting_OneKeyPowerSaving": "Energiesparen"
 };
 var enMap = {
     "4": "Failed to connect, please try again later. ",
@@ -16973,7 +16975,9 @@ var enMap = {
     "UITribeReport_NoOpponents": "No players to report",
     "UITribeReport_NoOpponentsHint": "You have not played against anyone at this table yet.",
     "UIMineFeedback_AttachLogs": "Attach diagnostic logs",
-    "UIMineFeedback_LogDetails": "Includes device details, hand stages, network status and errors from the last 48 hours to investigate issues such as blank screens."
+    "UIMineFeedback_LogDetails": "Includes device details, hand stages, network status and errors from the last 48 hours to investigate issues such as blank screens.",
+    "UIGameplaySetting_OneKeyMute": "Mute All",
+    "UIGameplaySetting_OneKeyPowerSaving": "Power Saving"
 };
 var esMap = {
     "4": "Error de red. Reintente.",
@@ -25362,7 +25366,9 @@ var esMap = {
     "UITribeReport_NoOpponents": "No hay jugadores para reportar",
     "UITribeReport_NoOpponentsHint": "A\xFAn no has jugado contra nadie en esta mesa.",
     "UIMineFeedback_AttachLogs": "Adjuntar registros de diagn\xF3stico",
-    "UIMineFeedback_LogDetails": "Incluyen datos del dispositivo, fases de juego, estado de red y errores de las \xFAltimas 48 horas para investigar fallos como la pantalla en blanco."
+    "UIMineFeedback_LogDetails": "Incluyen datos del dispositivo, fases de juego, estado de red y errores de las \xFAltimas 48 horas para investigar fallos como la pantalla en blanco.",
+    "UIGameplaySetting_OneKeyMute": "Silenciar todo",
+    "UIGameplaySetting_OneKeyPowerSaving": "Ahorro de energ\xEDa"
 };
 var frMap = {
     "4": "Erreur r\xE9seau. R\xE9essayez.",
@@ -33751,7 +33757,9 @@ var frMap = {
     "UITribeReport_NoOpponents": "Aucun joueur \xE0 signaler",
     "UITribeReport_NoOpponentsHint": "Vous n\u2019avez encore jou\xE9 contre personne \xE0 cette table.",
     "UIMineFeedback_AttachLogs": "Joindre les journaux de diagnostic",
-    "UIMineFeedback_LogDetails": "Les donn\xE9es de l\u2019appareil, les phases de jeu, l\u2019\xE9tat du r\xE9seau et les erreurs des derni\xE8res 48 h aident \xE0 analyser les \xE9crans blancs et autres probl\xE8mes."
+    "UIMineFeedback_LogDetails": "Les donn\xE9es de l\u2019appareil, les phases de jeu, l\u2019\xE9tat du r\xE9seau et les erreurs des derni\xE8res 48 h aident \xE0 analyser les \xE9crans blancs et autres probl\xE8mes.",
+    "UIGameplaySetting_OneKeyMute": "Muet pour tous",
+    "UIGameplaySetting_OneKeyPowerSaving": "\xC9conomie d'\xE9nergie"
 };
 var hiMap = {
     "4": "\u0928\u0947\u091F\u0935\u0930\u094D\u0915 \u0924\u094D\u0930\u0941\u091F\u093F\u0964 \u092C\u093E\u0926 \u092E\u0947\u0902 \u0915\u094B\u0936\u093F\u0936 \u0915\u0930\u0947\u0902\u0964",
@@ -42140,7 +42148,9 @@ var hiMap = {
     "UITribeReport_NoOpponents": "\u0930\u093F\u092A\u094B\u0930\u094D\u091F \u0915\u0930\u0928\u0947 \u0915\u0947 \u0932\u093F\u090F \u0915\u094B\u0908 \u0916\u093F\u0932\u093E\u0921\u093C\u0940 \u0928\u0939\u0940\u0902",
     "UITribeReport_NoOpponentsHint": "\u0906\u092A\u0928\u0947 \u0905\u092D\u0940 \u0924\u0915 \u0907\u0938 \u091F\u0947\u092C\u0932 \u092A\u0930 \u0915\u093F\u0938\u0940 \u0915\u0947 \u0938\u093E\u0925 \u0928\u0939\u0940\u0902 \u0916\u0947\u0932\u093E \u0939\u0948\u0964",
     "UIMineFeedback_AttachLogs": "\u0921\u093E\u092F\u0917\u094D\u0928\u094B\u0938\u094D\u091F\u093F\u0915 \u0932\u0949\u0917 \u0938\u0902\u0932\u0917\u094D\u0928 \u0915\u0930\u0947\u0902",
-    "UIMineFeedback_LogDetails": "\u0916\u093E\u0932\u0940 \u0938\u094D\u0915\u094D\u0930\u0940\u0928 \u091C\u0948\u0938\u0940 \u0938\u092E\u0938\u094D\u092F\u093E\u0913\u0902 \u0915\u0940 \u091C\u093E\u0901\u091A \u0915\u0947 \u0932\u093F\u090F \u092A\u093F\u091B\u0932\u0947 48 \u0918\u0902\u091F\u094B\u0902 \u0915\u0940 \u0921\u093F\u0935\u093E\u0907\u0938 \u091C\u093E\u0928\u0915\u093E\u0930\u0940, \u0916\u0947\u0932 \u0915\u0947 \u091A\u0930\u0923, \u0928\u0947\u091F\u0935\u0930\u094D\u0915 \u0915\u0940 \u0938\u094D\u0925\u093F\u0924\u093F \u0914\u0930 \u0924\u094D\u0930\u0941\u091F\u093F\u092F\u093E\u0901 \u0936\u093E\u092E\u093F\u0932 \u0939\u0948\u0902\u0964"
+    "UIMineFeedback_LogDetails": "\u0916\u093E\u0932\u0940 \u0938\u094D\u0915\u094D\u0930\u0940\u0928 \u091C\u0948\u0938\u0940 \u0938\u092E\u0938\u094D\u092F\u093E\u0913\u0902 \u0915\u0940 \u091C\u093E\u0901\u091A \u0915\u0947 \u0932\u093F\u090F \u092A\u093F\u091B\u0932\u0947 48 \u0918\u0902\u091F\u094B\u0902 \u0915\u0940 \u0921\u093F\u0935\u093E\u0907\u0938 \u091C\u093E\u0928\u0915\u093E\u0930\u0940, \u0916\u0947\u0932 \u0915\u0947 \u091A\u0930\u0923, \u0928\u0947\u091F\u0935\u0930\u094D\u0915 \u0915\u0940 \u0938\u094D\u0925\u093F\u0924\u093F \u0914\u0930 \u0924\u094D\u0930\u0941\u091F\u093F\u092F\u093E\u0901 \u0936\u093E\u092E\u093F\u0932 \u0939\u0948\u0902\u0964",
+    "UIGameplaySetting_OneKeyMute": "\u0938\u092D\u0940 \u092E\u094D\u092F\u0942\u091F",
+    "UIGameplaySetting_OneKeyPowerSaving": "\u092A\u093E\u0935\u0930 \u0938\u0947\u0935\u093F\u0902\u0917"
 };
 var itMap = {
     "4": "Errore di rete. Riprova.",
@@ -50529,7 +50539,9 @@ var itMap = {
     "UITribeReport_NoOpponents": "Nessun giocatore da segnalare",
     "UITribeReport_NoOpponentsHint": "Non hai ancora giocato contro nessuno a questo tavolo.",
     "UIMineFeedback_AttachLogs": "Allega i log di diagnostica",
-    "UIMineFeedback_LogDetails": "Includono dati del dispositivo, fasi di gioco, stato della rete ed errori delle ultime 48 ore per analizzare problemi come lo schermo bianco."
+    "UIMineFeedback_LogDetails": "Includono dati del dispositivo, fasi di gioco, stato della rete ed errori delle ultime 48 ore per analizzare problemi come lo schermo bianco.",
+    "UIGameplaySetting_OneKeyMute": "Silenzia tutti",
+    "UIGameplaySetting_OneKeyPowerSaving": "Risparmio energetico"
 };
 var jaMap = {
     "4": "\u901A\u4FE1\u30A8\u30E9\u30FC\u3067\u3059\u3002\u3082\u3046\u4E00\u5EA6\u8A66\u3057\u3066\u304F\u3060\u3055\u3044\u3002",
@@ -58918,7 +58930,9 @@ var jaMap = {
     "UITribeReport_NoOpponents": "\u901A\u5831\u3067\u304D\u308B\u30D7\u30EC\u30A4\u30E4\u30FC\u304C\u3044\u307E\u305B\u3093",
     "UITribeReport_NoOpponentsHint": "\u3053\u306E\u30C6\u30FC\u30D6\u30EB\u3067\u306F\u307E\u3060\u8AB0\u3068\u3082\u5BFE\u6226\u3057\u3066\u3044\u307E\u305B\u3093\u3002",
     "UIMineFeedback_AttachLogs": "\u8A3A\u65AD\u30ED\u30B0\u3092\u6DFB\u4ED8",
-    "UIMineFeedback_LogDetails": "\u753B\u9762\u304C\u767D\u304F\u306A\u308B\u306A\u3069\u306E\u554F\u984C\u3092\u8ABF\u67FB\u3059\u308B\u305F\u3081\u3001\u904E\u53BB48\u6642\u9593\u306E\u7AEF\u672B\u60C5\u5831\u3001\u30B2\u30FC\u30E0\u306E\u9032\u884C\u6BB5\u968E\u3001\u901A\u4FE1\u72B6\u614B\u3001\u30A8\u30E9\u30FC\u8A18\u9332\u3092\u542B\u307F\u307E\u3059\u3002"
+    "UIMineFeedback_LogDetails": "\u753B\u9762\u304C\u767D\u304F\u306A\u308B\u306A\u3069\u306E\u554F\u984C\u3092\u8ABF\u67FB\u3059\u308B\u305F\u3081\u3001\u904E\u53BB48\u6642\u9593\u306E\u7AEF\u672B\u60C5\u5831\u3001\u30B2\u30FC\u30E0\u306E\u9032\u884C\u6BB5\u968E\u3001\u901A\u4FE1\u72B6\u614B\u3001\u30A8\u30E9\u30FC\u8A18\u9332\u3092\u542B\u307F\u307E\u3059\u3002",
+    "UIGameplaySetting_OneKeyMute": "\u4E00\u62EC\u30DF\u30E5\u30FC\u30C8",
+    "UIGameplaySetting_OneKeyPowerSaving": "\u7701\u96FB\u529B"
 };
 var koMap = {
     "4": "\uB124\uD2B8\uC6CC\uD06C \uC624\uB958. \uB2E4\uC2DC \uC2DC\uB3C4.",
@@ -67307,7 +67321,9 @@ var koMap = {
     "UITribeReport_NoOpponents": "\uC2E0\uACE0\uD560 \uD50C\uB808\uC774\uC5B4\uAC00 \uC5C6\uC2B5\uB2C8\uB2E4",
     "UITribeReport_NoOpponentsHint": "\uC544\uC9C1 \uC774 \uD14C\uC774\uBE14\uC5D0\uC11C \uB204\uAD6C\uC640\uB3C4 \uD50C\uB808\uC774\uD558\uC9C0 \uC54A\uC558\uC2B5\uB2C8\uB2E4.",
     "UIMineFeedback_AttachLogs": "\uC9C4\uB2E8 \uB85C\uADF8 \uCCA8\uBD80",
-    "UIMineFeedback_LogDetails": "\uD770 \uD654\uBA74 \uB4F1\uC758 \uBB38\uC81C\uB97C \uC870\uC0AC\uD558\uAE30 \uC704\uD574 \uCD5C\uADFC 48\uC2DC\uAC04\uC758 \uAE30\uAE30 \uC815\uBCF4, \uAC8C\uC784 \uC9C4\uD589 \uB2E8\uACC4, \uB124\uD2B8\uC6CC\uD06C \uC0C1\uD0DC \uBC0F \uC624\uB958 \uAE30\uB85D\uC744 \uD3EC\uD568\uD569\uB2C8\uB2E4."
+    "UIMineFeedback_LogDetails": "\uD770 \uD654\uBA74 \uB4F1\uC758 \uBB38\uC81C\uB97C \uC870\uC0AC\uD558\uAE30 \uC704\uD574 \uCD5C\uADFC 48\uC2DC\uAC04\uC758 \uAE30\uAE30 \uC815\uBCF4, \uAC8C\uC784 \uC9C4\uD589 \uB2E8\uACC4, \uB124\uD2B8\uC6CC\uD06C \uC0C1\uD0DC \uBC0F \uC624\uB958 \uAE30\uB85D\uC744 \uD3EC\uD568\uD569\uB2C8\uB2E4.",
+    "UIGameplaySetting_OneKeyMute": "\uC804\uCCB4 \uC74C\uC18C\uAC70",
+    "UIGameplaySetting_OneKeyPowerSaving": "\uC808\uC804 \uBAA8\uB4DC"
 };
 var ptMap = {
     "4": "Erro de conex\xE3o, favor tentar novamente. ",
@@ -75696,7 +75712,9 @@ var ptMap = {
     "UITribeReport_NoOpponents": "Nenhum jogador para denunciar",
     "UITribeReport_NoOpponentsHint": "Ainda n\xE3o jogou contra ningu\xE9m nesta mesa.",
     "UIMineFeedback_AttachLogs": "Anexar registros de diagn\xF3stico",
-    "UIMineFeedback_LogDetails": "Inclui dados do dispositivo, fases do jogo, estado da rede e erros das \xFAltimas 48 horas para investigar problemas como a tela em branco."
+    "UIMineFeedback_LogDetails": "Inclui dados do dispositivo, fases do jogo, estado da rede e erros das \xFAltimas 48 horas para investigar problemas como a tela em branco.",
+    "UIGameplaySetting_OneKeyMute": "Silenciar todos",
+    "UIGameplaySetting_OneKeyPowerSaving": "Economia de energia"
 };
 var ruMap = {
     "4": "\u0421\u0435\u0442\u044C. \u041F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u0435.",
@@ -84085,7 +84103,9 @@ var ruMap = {
     "UITribeReport_NoOpponents": "\u041D\u0435\u0442 \u0438\u0433\u0440\u043E\u043A\u043E\u0432 \u0434\u043B\u044F \u0436\u0430\u043B\u043E\u0431\u044B",
     "UITribeReport_NoOpponentsHint": "\u0412\u044B \u0435\u0449\u0451 \u043D\u0438 \u0441 \u043A\u0435\u043C \u043D\u0435 \u0438\u0433\u0440\u0430\u043B\u0438 \u0437\u0430 \u044D\u0442\u0438\u043C \u0441\u0442\u043E\u043B\u043E\u043C.",
     "UIMineFeedback_AttachLogs": "\u041F\u0440\u0438\u043A\u0440\u0435\u043F\u0438\u0442\u044C \u0436\u0443\u0440\u043D\u0430\u043B\u044B \u0434\u0438\u0430\u0433\u043D\u043E\u0441\u0442\u0438\u043A\u0438",
-    "UIMineFeedback_LogDetails": "\u0414\u043B\u044F \u0430\u043D\u0430\u043B\u0438\u0437\u0430 \u0431\u0435\u043B\u043E\u0433\u043E \u044D\u043A\u0440\u0430\u043D\u0430 \u0438 \u0434\u0440\u0443\u0433\u0438\u0445 \u0441\u0431\u043E\u0435\u0432 \u043F\u0435\u0440\u0435\u0434\u0430\u044E\u0442\u0441\u044F \u0441\u0432\u0435\u0434\u0435\u043D\u0438\u044F \u043E\u0431 \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0435, \u044D\u0442\u0430\u043F\u0430\u0445 \u0438\u0433\u0440\u044B, \u0441\u043E\u0441\u0442\u043E\u044F\u043D\u0438\u0438 \u0441\u0435\u0442\u0438 \u0438 \u043E\u0448\u0438\u0431\u043A\u0430\u0445 \u0437\u0430 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435 48 \u0447\u0430\u0441\u043E\u0432."
+    "UIMineFeedback_LogDetails": "\u0414\u043B\u044F \u0430\u043D\u0430\u043B\u0438\u0437\u0430 \u0431\u0435\u043B\u043E\u0433\u043E \u044D\u043A\u0440\u0430\u043D\u0430 \u0438 \u0434\u0440\u0443\u0433\u0438\u0445 \u0441\u0431\u043E\u0435\u0432 \u043F\u0435\u0440\u0435\u0434\u0430\u044E\u0442\u0441\u044F \u0441\u0432\u0435\u0434\u0435\u043D\u0438\u044F \u043E\u0431 \u0443\u0441\u0442\u0440\u043E\u0439\u0441\u0442\u0432\u0435, \u044D\u0442\u0430\u043F\u0430\u0445 \u0438\u0433\u0440\u044B, \u0441\u043E\u0441\u0442\u043E\u044F\u043D\u0438\u0438 \u0441\u0435\u0442\u0438 \u0438 \u043E\u0448\u0438\u0431\u043A\u0430\u0445 \u0437\u0430 \u043F\u043E\u0441\u043B\u0435\u0434\u043D\u0438\u0435 48 \u0447\u0430\u0441\u043E\u0432.",
+    "UIGameplaySetting_OneKeyMute": "\u0411\u0435\u0437 \u0437\u0432\u0443\u043A\u0430",
+    "UIGameplaySetting_OneKeyPowerSaving": "\u042D\u043A\u043E\u043D\u043E\u043C\u0438\u044F \u0437\u0430\u0440\u044F\u0434\u0430"
 };
 var thMap = {
     "4": "\u0E40\u0E19\u0E47\u0E15\u0E1C\u0E34\u0E14\u0E1E\u0E25\u0E32\u0E14 \u0E25\u0E2D\u0E07\u0E43\u0E2B\u0E21\u0E48",
@@ -92474,7 +92494,9 @@ var thMap = {
     "UITribeReport_NoOpponents": "\u0E44\u0E21\u0E48\u0E21\u0E35\u0E1C\u0E39\u0E49\u0E40\u0E25\u0E48\u0E19\u0E43\u0E2B\u0E49\u0E23\u0E32\u0E22\u0E07\u0E32\u0E19",
     "UITribeReport_NoOpponentsHint": "\u0E04\u0E38\u0E13\u0E22\u0E31\u0E07\u0E44\u0E21\u0E48\u0E44\u0E14\u0E49\u0E40\u0E25\u0E48\u0E19\u0E01\u0E31\u0E1A\u0E43\u0E04\u0E23\u0E17\u0E35\u0E48\u0E42\u0E15\u0E4A\u0E30\u0E19\u0E35\u0E49",
     "UIMineFeedback_AttachLogs": "\u0E41\u0E19\u0E1A\u0E1A\u0E31\u0E19\u0E17\u0E36\u0E01\u0E01\u0E32\u0E23\u0E27\u0E34\u0E19\u0E34\u0E08\u0E09\u0E31\u0E22",
-    "UIMineFeedback_LogDetails": "\u0E23\u0E27\u0E21\u0E02\u0E49\u0E2D\u0E21\u0E39\u0E25\u0E2D\u0E38\u0E1B\u0E01\u0E23\u0E13\u0E4C \u0E02\u0E31\u0E49\u0E19\u0E15\u0E2D\u0E19\u0E01\u0E32\u0E23\u0E40\u0E25\u0E48\u0E19 \u0E2A\u0E16\u0E32\u0E19\u0E30\u0E40\u0E04\u0E23\u0E37\u0E2D\u0E02\u0E48\u0E32\u0E22 \u0E41\u0E25\u0E30\u0E02\u0E49\u0E2D\u0E1C\u0E34\u0E14\u0E1E\u0E25\u0E32\u0E14\u0E43\u0E19 48 \u0E0A\u0E31\u0E48\u0E27\u0E42\u0E21\u0E07\u0E17\u0E35\u0E48\u0E1C\u0E48\u0E32\u0E19\u0E21\u0E32 \u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E27\u0E34\u0E40\u0E04\u0E23\u0E32\u0E30\u0E2B\u0E4C\u0E1B\u0E31\u0E0D\u0E2B\u0E32 \u0E40\u0E0A\u0E48\u0E19 \u0E2B\u0E19\u0E49\u0E32\u0E08\u0E2D\u0E02\u0E32\u0E27"
+    "UIMineFeedback_LogDetails": "\u0E23\u0E27\u0E21\u0E02\u0E49\u0E2D\u0E21\u0E39\u0E25\u0E2D\u0E38\u0E1B\u0E01\u0E23\u0E13\u0E4C \u0E02\u0E31\u0E49\u0E19\u0E15\u0E2D\u0E19\u0E01\u0E32\u0E23\u0E40\u0E25\u0E48\u0E19 \u0E2A\u0E16\u0E32\u0E19\u0E30\u0E40\u0E04\u0E23\u0E37\u0E2D\u0E02\u0E48\u0E32\u0E22 \u0E41\u0E25\u0E30\u0E02\u0E49\u0E2D\u0E1C\u0E34\u0E14\u0E1E\u0E25\u0E32\u0E14\u0E43\u0E19 48 \u0E0A\u0E31\u0E48\u0E27\u0E42\u0E21\u0E07\u0E17\u0E35\u0E48\u0E1C\u0E48\u0E32\u0E19\u0E21\u0E32 \u0E40\u0E1E\u0E37\u0E48\u0E2D\u0E27\u0E34\u0E40\u0E04\u0E23\u0E32\u0E30\u0E2B\u0E4C\u0E1B\u0E31\u0E0D\u0E2B\u0E32 \u0E40\u0E0A\u0E48\u0E19 \u0E2B\u0E19\u0E49\u0E32\u0E08\u0E2D\u0E02\u0E32\u0E27",
+    "UIGameplaySetting_OneKeyMute": "\u0E1B\u0E34\u0E14\u0E40\u0E2A\u0E35\u0E22\u0E07\u0E17\u0E31\u0E49\u0E07\u0E2B\u0E21\u0E14",
+    "UIGameplaySetting_OneKeyPowerSaving": "\u0E1B\u0E23\u0E30\u0E2B\u0E22\u0E31\u0E14\u0E1E\u0E25\u0E31\u0E07\u0E07\u0E32\u0E19"
 };
 var zh_TWMap = {
     "4": "\u7DB2\u8DEF\u932F\u8AA4\uFF0C\u8ACB\u7A0D\u5F8C\u91CD\u8A66",
@@ -100863,7 +100885,9 @@ var zh_TWMap = {
     "UITribeReport_NoOpponents": "\u66AB\u7121\u53EF\u8209\u5831\u7684\u73A9\u5BB6",
     "UITribeReport_NoOpponentsHint": "\u4F60\u9084\u6C92\u6709\u8207\u672C\u684C\u73A9\u5BB6\u5C0D\u5F08\u3002",
     "UIMineFeedback_AttachLogs": "\u9644\u4E0A\u8A3A\u65B7\u65E5\u8A8C",
-    "UIMineFeedback_LogDetails": "\u5305\u542B\u8FD1 48 \u5C0F\u6642\u7684\u88DD\u7F6E\u74B0\u5883\u3001\u724C\u5C40\u968E\u6BB5\u3001\u7DB2\u8DEF\u72C0\u614B\u53CA\u932F\u8AA4\u8A18\u9304\uFF0C\u7528\u65BC\u6392\u67E5\u767D\u5C4F\u7B49\u554F\u984C\u3002"
+    "UIMineFeedback_LogDetails": "\u5305\u542B\u8FD1 48 \u5C0F\u6642\u7684\u88DD\u7F6E\u74B0\u5883\u3001\u724C\u5C40\u968E\u6BB5\u3001\u7DB2\u8DEF\u72C0\u614B\u53CA\u932F\u8AA4\u8A18\u9304\uFF0C\u7528\u65BC\u6392\u67E5\u767D\u5C4F\u7B49\u554F\u984C\u3002",
+    "UIGameplaySetting_OneKeyMute": "\u4E00\u9375\u975C\u97F3",
+    "UIGameplaySetting_OneKeyPowerSaving": "\u4E00\u9375\u7701\u96FB"
 };
 var viMap = {
     "4": "L\u1ED7i m\u1EA1ng. Th\u1EED l\u1EA1i.",
@@ -109252,7 +109276,9 @@ var viMap = {
     "UITribeReport_NoOpponents": "Kh\xF4ng c\xF3 ng\u01B0\u1EDDi ch\u01A1i \u0111\u1EC3 b\xE1o c\xE1o",
     "UITribeReport_NoOpponentsHint": "B\u1EA1n ch\u01B0a ch\u01A1i v\u1EDBi ai t\u1EA1i b\xE0n n\xE0y.",
     "UIMineFeedback_AttachLogs": "\u0110\xEDnh k\xE8m nh\u1EADt k\xFD ch\u1EA9n \u0111o\xE1n",
-    "UIMineFeedback_LogDetails": "Bao g\u1ED3m th\xF4ng tin thi\u1EBFt b\u1ECB, giai \u0111o\u1EA1n v\xE1n b\xE0i, tr\u1EA1ng th\xE1i m\u1EA1ng v\xE0 l\u1ED7i trong 48 gi\u1EDD qua \u0111\u1EC3 ki\u1EC3m tra c\xE1c s\u1EF1 c\u1ED1 nh\u01B0 m\xE0n h\xECnh tr\u1EAFng."
+    "UIMineFeedback_LogDetails": "Bao g\u1ED3m th\xF4ng tin thi\u1EBFt b\u1ECB, giai \u0111o\u1EA1n v\xE1n b\xE0i, tr\u1EA1ng th\xE1i m\u1EA1ng v\xE0 l\u1ED7i trong 48 gi\u1EDD qua \u0111\u1EC3 ki\u1EC3m tra c\xE1c s\u1EF1 c\u1ED1 nh\u01B0 m\xE0n h\xECnh tr\u1EAFng.",
+    "UIGameplaySetting_OneKeyMute": "T\u1EAFt ti\u1EBFng t\u1EA5t c\u1EA3",
+    "UIGameplaySetting_OneKeyPowerSaving": "Ti\u1EBFt ki\u1EC7m pin"
 };
 var zh_CNMap = {
     "4": "\u7F51\u7EDC\u9519\u8BEF\uFF0C\u8BF7\u7A0D\u540E\u91CD\u8BD5",
@@ -117641,7 +117667,9 @@ var zh_CNMap = {
     "UITribeReport_NoOpponents": "\u6682\u65E0\u53EF\u4E3E\u62A5\u7684\u73A9\u5BB6",
     "UITribeReport_NoOpponentsHint": "\u4F60\u8FD8\u6CA1\u6709\u4E0E\u672C\u684C\u73A9\u5BB6\u5BF9\u5F08\u3002",
     "UIMineFeedback_AttachLogs": "\u9644\u4E0A\u8BCA\u65AD\u65E5\u5FD7",
-    "UIMineFeedback_LogDetails": "\u5305\u542B\u8FD1 48 \u5C0F\u65F6\u7684\u8BBE\u5907\u73AF\u5883\u3001\u724C\u5C40\u9636\u6BB5\u3001\u7F51\u7EDC\u72B6\u6001\u548C\u9519\u8BEF\u8BB0\u5F55\uFF0C\u7528\u4E8E\u6392\u67E5\u767D\u5C4F\u7B49\u95EE\u9898\u3002"
+    "UIMineFeedback_LogDetails": "\u5305\u542B\u8FD1 48 \u5C0F\u65F6\u7684\u8BBE\u5907\u73AF\u5883\u3001\u724C\u5C40\u9636\u6BB5\u3001\u7F51\u7EDC\u72B6\u6001\u548C\u9519\u8BEF\u8BB0\u5F55\uFF0C\u7528\u4E8E\u6392\u67E5\u767D\u5C4F\u7B49\u95EE\u9898\u3002",
+    "UIGameplaySetting_OneKeyMute": "\u4E00\u952E\u9759\u97F3",
+    "UIGameplaySetting_OneKeyPowerSaving": "\u4E00\u952E\u7701\u7535"
 };
 var localesData = {
     "de": deMap,

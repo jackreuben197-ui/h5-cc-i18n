@@ -8408,3 +8408,5 @@ UITribeReport_NoOpponents=No players to report
 UITribeReport_NoOpponentsHint=You have not played against anyone at this table yet.
 UIMineFeedback_AttachLogs=Attach diagnostic logs
 UIMineFeedback_LogDetails=Includes device details, hand stages, network status and errors from the last 48 hours to investigate issues such as blank screens.
+UIGameplaySetting_OneKeyMute=Mute All
+UIGameplaySetting_OneKeyPowerSaving=Power Saving
