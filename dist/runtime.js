@@ -75736,7 +75736,7 @@ var ptMap = {
     "UIRechargeReward_CoinsDescription": "{0}. Sua recompensa em UC foi enviada para Minha Carteira.",
     "UIRechargeReward_RechargeSource": "Recompensas de recarga",
     "UIChannelC_LiveWins": "Ganhos",
-    "UIChannelC_JoinShort": "Ingresse",
+    "UIChannelC_JoinShort": "Jogar",
     "UITexas_PlayerInfo_SixtyDays": "Apenas dados dos \xFAltimos 60 dias",
     "UIMTT_ContinueWatching": "Continuar assistindo",
     "UIMTT_ReturnLobby": "Voltar ao lobby",
